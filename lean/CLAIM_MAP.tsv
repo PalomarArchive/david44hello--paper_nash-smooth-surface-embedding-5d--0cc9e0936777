@@ -1,0 +1,23 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Theorem 1.1	Section 1	SurfaceEmbedding.theorem_1_1	PROVED-FROM-NAMED-RESULTS	All parts: embedding in R^5, no smaller dimension, (1) closed surfaces, (2) open surfaces. Any number of components.	yes
+Theorem 1.1 (second sentence)	Section 1	SurfaceEmbedding.theorem_1_1_optimal	PROVED-FROM-NAMED-RESULTS	Uses only Massey's theorem for the projective plane. One connected closed surface fails for every m <= 4.	yes
+Theorem 1.2	Section 1	SurfaceEmbedding.theorem_1_2	PROVED-FROM-NAMED-RESULTS	All three cases and the sentence on isotopy.	yes
+Corollary 1.3	Section 1	SurfaceEmbedding.corollary_1_3	PROVED-FROM-NAMED-RESULTS	All four sentences, with the projective plane.	yes
+Positive curvature on the projective plane (abstract and Section 1)	Section 1	SurfaceEmbedding.projective_plane_positive_curvature	PROVED-FROM-NAMED-RESULTS	Uses only Massey's theorem. The paper calls the result classical.	yes
+Lemma 2.2	Section 2	SurfaceEmbedding.lemma_2_2	PROVED-FROM-NAMED-RESULTS	For every q >= 2.	no
+Lemma 2.3	Section 2	SurfaceEmbedding.lemma_2_3	PROVED-FROM-NAMED-RESULTS		no
+Lemma 2.4	Section 2	SurfaceEmbedding.lemma_2_4	PROVED	Closed surfaces and nonempty open surfaces. The Hessian is positive in the direction of the second coordinate.	no
+Lemma 2.4 after a given list (Section 3)	Section 3	SurfaceEmbedding.lemma_2_4_relative	PROVED	Closed surfaces. The given finite list satisfies Position and FieldsFinite. The position conditions hold for both lists together.	no
+Lemma 2.5	Section 2	SurfaceEmbedding.lemma_2_5	PROVED	The second form must be nonzero near P. The rule by which the normal field is carried along is not recorded.	no
+Proposition 2.1	Section 2	SurfaceEmbedding.proposition_2_1	PROVED-FROM-NAMED-RESULTS	Closed and open surfaces. The short immersion has a unit normal field, as in the paper.	no
+Lemma 3.2	Section 3	SurfaceEmbedding.lemma_3_2	PROVED-FROM-NAMED-RESULTS	In coordinates, with smooth dependence on the parameter. An injective isometric immersion of an open disk, which is an embedding on every smaller closed disk.	no
+Proposition 3.1	Section 3	SurfaceEmbedding.proposition_3_1	PROVED-FROM-NAMED-RESULTS	Closed connected surfaces.	no
+A normal field with an even signed number of zeros	Section 3.1	SurfaceEmbedding.section_3_1_parity	PROVED	For immersions of closed connected surfaces: some normal field with nondegenerate zeros has an even signed count. That all fields give the same count is not proved.	no
+A signed number of zeros is kept along a smooth family of immersions	Section 3.1	SurfaceEmbedding.section_3_1_invariance	PROVED	For immersions of closed connected surfaces: a signed count of the first immersion of a smooth family is also one of the last immersion.	no
+Unit normal field for Euler number zero	Section 3.1	SurfaceEmbedding.section_3_1_normal	PROVED	For immersions of closed connected surfaces.	no
+Unit normal field on open surfaces	Section 5	SurfaceEmbedding.section_5_open_normal	PROVED		no
+Lemma 4.1	Section 4	SurfaceEmbedding.lemma_4_1	PROVED		no
+Proposition 4.2	Section 4	SurfaceEmbedding.proposition_4_2	PROVED-FROM-NAMED-RESULTS	Connected open surfaces. The proper embedding needs a complete metric.	no
+Lemma 4.3	Section 4	SurfaceEmbedding.lemma_4_3	PROVED	At a point of a chart.	no
+Proposition 4.4, closed surfaces	Section 4	SurfaceEmbedding.proposition_4_4_closed	PROVED		no
+Proposition 4.4, open surfaces	Section 4	SurfaceEmbedding.proposition_4_4_open	PROVED	Closeness in the fine C^0 topology. The paper has the fine C^1 topology.	no
